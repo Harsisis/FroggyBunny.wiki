@@ -22,7 +22,7 @@ Pour résoudre ce conflit :
 ### Tag : Draggable
 Il est important que le GameObject auquel vous souhaiter donner ce Tag, si il n'existe pas sur votre projet penser à le créer : "Draggable"
 
-### Script : DragAndDrop
+### Script : DragAndDrop 📄 
 Ajouter le script sur le GameObject
 
 ![image](https://user-images.githubusercontent.com/56965488/161718543-7d3cce2a-47cd-4625-b19e-2efb43322340.png)
@@ -35,7 +35,7 @@ Ce script possède plusieurs champs à renseigner :
 * Xaxis : Boolean qui une fois coché permet à l'objet de se déplacer sur l'axe X
 * Yaxis : Boolean qui une fois coché permet à l'objet de se déplacer sur l'axe Y
 
-### Input (exemple clic gauche souris)
+### Input (exemple clic gauche souris) 🐁 
 1. Ajouter une input
 
 ![image](https://user-images.githubusercontent.com/56965488/161719497-3097f458-9123-4e67-8e3f-ed93cf7acefa.png)
@@ -52,4 +52,4 @@ Ce script possède plusieurs champs à renseigner :
 
 ![Capture d’écran (17)](https://user-images.githubusercontent.com/56965488/161720846-bc7bdfca-5e5b-40d3-a5b0-99b5d3aec048.png)
 
-### Unity Component
+### Unity Component 🗳️ 
