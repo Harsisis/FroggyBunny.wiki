@@ -30,7 +30,6 @@ Ajouter le script sur le GameObject
 Ce script possède plusieurs champs à renseigner :
 
 * input : champ à remplir avec la bonne input, voir section input
-
 * Mouse Drag Physic Speed : règle la vitesse avec laquelle le mur va suivre le pointer, marche uniquement avec un rigidBody2D
 * Mouse Drag Speed : règle la vitesse avec laquelle le mur va suivre le pointer, marche uniquement avec un rigidBody simple
 * Xaxis : Boolean qui une fois coché permet à l'objet de se déplacer sur l'axe X
