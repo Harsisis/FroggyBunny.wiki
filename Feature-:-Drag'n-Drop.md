@@ -6,6 +6,7 @@ La fonctionnalité du Drag'n Drop est un élément de gameplay multijoueur qui p
 ### Téléchargement du paquet 
 Sur Unity, aller dans l'onglet "Component" puis "Paquet Manager" et enfin "Packages"
 Une fois sur cette page vérifiez en haut à gauche que que l'on recherche dans unity registry puis rechercher "input system", installer ce paquet.
+Il faut également installer "Custom binding composite" dans les samples afin de pouvoir créer des écoutes sur les inputs.
 
 Une fois l'installation terminé pensez à redémarrer Unity.
 
