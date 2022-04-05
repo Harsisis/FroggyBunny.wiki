@@ -1,5 +1,3 @@
-[Accueil](https://github.com/Harsisis/FroggyBunny/wiki)
-
 # Drag'n Drop ✋ 
 
 La fonctionnalité du Drag'n Drop est un élément de gameplay multijoueur qui permet la coopération entre les deux joueurs.
