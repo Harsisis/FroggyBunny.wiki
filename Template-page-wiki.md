@@ -4,12 +4,13 @@
 
 ## Section
 
-`
-<html>
-  <body>
-    <h1>Hello World !</h1>
-  </body>
-</html>
+`csharp
+void PlayNextSong()
+    {
+        musicIndex = (musicIndex + 1) % playlist.Length;
+        audioSource.clip = playlist[musicIndex];
+        audioSource.Play();
+    }
 `
 
 ## Section
