@@ -1,5 +1,3 @@
-[Accueil](https://github.com/Harsisis/FroggyBunny/wiki)
-
 # Titre
 
 ## Section
