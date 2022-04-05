@@ -4,14 +4,14 @@
 
 ## Section
 
-`
+```csharp
 void PlayNextSong()
     {
         musicIndex = (musicIndex + 1) % playlist.Length;
         audioSource.clip = playlist[musicIndex];
         audioSource.Play();
     }
-`
+``` 
 
 ## Section
 
