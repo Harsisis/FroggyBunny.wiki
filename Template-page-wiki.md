@@ -4,7 +4,7 @@
 
 ## Section
 
-`csharp
+`
 void PlayNextSong()
     {
         musicIndex = (musicIndex + 1) % playlist.Length;
