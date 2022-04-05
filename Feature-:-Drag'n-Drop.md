@@ -26,6 +26,7 @@ Il est important que le GameObject auquel vous souhaiter donner ce Tag, si il n'
 Ajouter le script sur le GameObject
 
 ![image](https://user-images.githubusercontent.com/56965488/161718543-7d3cce2a-47cd-4625-b19e-2efb43322340.png)
+
 Ce script possède plusieurs champs à renseigner :
 
 * input : champ à remplir avec la bonne input, voir section input
