@@ -58,3 +58,6 @@ Ce script possède plusieurs champs à renseigner :
 ![Capture d’écran (17)](https://user-images.githubusercontent.com/56965488/161720846-bc7bdfca-5e5b-40d3-a5b0-99b5d3aec048.png)
 
 ### Unity Component 🗳️ 
+Un boxCollider2D ainsi qu'un rigidBody sont nécessaire pour faire marcher le script
+* Si vous voulez utiliser la gravité, alors appliquer un rigidBody2D et utiliser le champs "Mouse Drag Physic Speed"
+* Sinon si vous ne voulez pas utiliser la gravité, alors appliquer un rigidBody et utiliser le champs "Mouse Drag Speed"
