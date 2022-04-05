@@ -20,6 +20,9 @@ Pour résoudre ce conflit :
 4. Paramètre "active input handling"
 5. Sélectionner "Both"
 
+![player_setting](https://user-images.githubusercontent.com/44612207/161734721-4860096f-317c-4c58-b84b-68f3cc6d3c74.png)
+
+
 ## Fonctionnement 🧑‍💼 
 ### Tag : Draggable
 Il est important que le GameObject auquel vous souhaiter donner ce Tag, si il n'existe pas sur votre projet penser à le créer : "Draggable"
