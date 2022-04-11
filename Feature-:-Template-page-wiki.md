@@ -11,6 +11,12 @@ void PlayNextSong()
     }
 ``` 
 
+```java
+
+System.out.println("Hello world !");
+
+```
+
 ## Section
 
 * Projet
