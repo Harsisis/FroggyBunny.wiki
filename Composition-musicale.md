@@ -19,15 +19,7 @@ https://user-images.githubusercontent.com/44612207/163714368-3d68fb03-606f-4c17-
 
 Inspiré par les tous premiers jeux vidéos sur borne arcade et sur console 8 bit, j'ai créé cette chanson dans une gamme majeure afin d'avoir un côté gai et enjoué, le tout sur une gamme A dans les aigües. La rythmique est intentionnellement saturée pour donné cet effet si particulier des basses sur ATARI 2600 ou encore sur Master system.
 J'ai repris dans l'idée un mélange entre l'introduction d'Alex Kidd et un côté très années 90 dans l'ère des tortues ninja et de Battle Toads. Un clin d'œil à notre héro qui est une grenouille. 
-
-### Theme de Bunny
-
-https://user-images.githubusercontent.com/44612207/163714658-6ff1016c-f59f-450d-b2fb-50bb868c85cc.mp4
-
-Complètement à l'opposé de l'esprit du menu principal pour créer un fort contraste entre notre héro et son Némésis. Tous les instruments utilisés sont en 16 bits, avec un tempo élevé, un gamme mineure et un gros drop C pour l'accordage. 
-Je me suis fortement inspiré du grand compositeur Manami Matsumae, connu entre autres pour son travail sur les Megaman, avec un guitare distordue et saturé jusqu'aux limites techniques des consoles de l'époques. 
-La rythmiques est saccadé sur un Shuffle au début du morceaux pour enchaîner sur une mélodique proche d'un solo de guitare avec un rythme plus linéaire.
-
+ 
 
 
 
