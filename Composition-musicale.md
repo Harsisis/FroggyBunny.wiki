@@ -39,7 +39,14 @@ Pour cette intro, j'ai créé un dialogue entre la basse et la mélodie pour cr�
 
 https://user-images.githubusercontent.com/44612207/163715129-56c7cf31-d2ce-4fb7-a2ee-79aad2b30af4.mp4
 
-Le tempo plus élevé, le rajout des percussions et la synchronisation entre les basses et la mélodie rendent le thème bien plus dynamique et vivant. On retrouve les éléments de l'intro, mais avec de nombreuses notes supplémentaires. La boucle est également bien plus longue. Grâces aux percussions, le côté tribal est renforcé. 
+Le tempo plus élevé, le rajout des percussions et la synchronisation entre les basses et la mélodie rendent le thème bien plus dynamique et vivant. On retrouve les éléments de l'intro, mais avec de nombreuses notes supplémentaires. La boucle est également bien plus longue. Grâces aux percussions posées dans les contretemps, qui sont les mêmes que les bongos de Donkey Kong Countries, le côté tribal est renforcé. 
+
+### Forest Cave 
+
+https://user-images.githubusercontent.com/44612207/163715295-1e0eea53-3adc-4f93-83c0-08ff0d9c5cc7.mp4
+
+Une autre variante du thème de la forêt, lorsque Froggy rentre dans la grotte. Proche de l'intro dans l'idée, je n'ai pas diminué le tempo pour garder du dynamisme. J'ai également rajouté l'instrument "Twang", un grand classique du jeu vidéo 16bits, comme une mélodie et elle dialogue avec la mélodie principale. 
+Pour donner une impression de ralentissement sans toucher au tempo, j'ai basculer le temps fort de la percussion sur le troisième temps. 
 
 
 
