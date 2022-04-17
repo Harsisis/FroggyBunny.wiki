@@ -17,7 +17,7 @@ Il ne reste plus qu'à choisir des instruments pour chaque piste, jusqu'à 16 pi
 
 https://user-images.githubusercontent.com/44612207/163714368-3d68fb03-606f-4c17-8a69-475d97e7285a.mp4
 
-Inspiré par les tous premiers jeux vidéos sur borne arcade et sur console 8 bit, j'ai créé cette chanson dans une gamme majeure afin d'avoir un côté gai et enjoué, le tout dans un accordage A très aigüe.  
+Inspiré par les tous premiers jeux vidéos sur borne arcade et sur console 8 bit, j'ai créé cette chanson dans une gamme majeure afin d'avoir un côté gai et enjoué, le tout dans un accordage "A" très aigüe.  
 La rythmique est intentionnellement saturée pour donné cet effet si particulier des basses sur ATARI 2600 ou encore sur Master system.  
 J'ai repris dans l'idée un mélange entre l'introduction d'Alex Kidd et un côté très années 90 dans l'ère des tortues ninja et de Battle Toads. Un clin d'œil à notre héro qui est une grenouille. 
 
@@ -26,14 +26,14 @@ J'ai repris dans l'idée un mélange entre l'introduction d'Alex Kidd et un côt
 https://user-images.githubusercontent.com/44612207/163714658-6ff1016c-f59f-450d-b2fb-50bb868c85cc.mp4
 
 Complètement à l'opposé de l'esprit du menu principal pour créer un fort contraste entre notre héro et son Némésis. Tous les instruments utilisés sont en 16 bits, avec un tempo élevé, un gamme mineure et un gros drop C pour l'accordage.   
-Je me suis fortement inspiré du grand compositeur Manami Matsumae, connu entre autres pour son travail sur les Megaman, avec un guitare distordue et saturé jusqu'aux limites techniques des consoles de l'époques.  
-La rythmiques est saccadé sur un Shuffle au début du morceaux pour enchaîner sur une mélodique proche d'un solo de guitare avec un rythme syncopé pour lui donner du dynamisme.
+Je me suis fortement inspiré du grand compositeur Manami Matsumae, connu entre autres pour son travail sur les Megaman, avec un guitare distordue et saturée jusqu'aux limites techniques des consoles de l'époque.  
+La rythmiques est saccadée par un Shuffle au début du morceaux pour enchaîner sur une mélodique proche d'un solo de guitare avec un rythme syncopé pour lui donner du dynamisme.
 
 ### Forest intro
 
 https://user-images.githubusercontent.com/44612207/163714885-d8ab041e-d31d-474e-b3d6-ccbecc0a8eda.mp4
 
-Version simplifiée du thème "Forest". Il s'agit d'un thème léger, avec des influences tribales. J'utilise l'instrument "Celesta" en mélodie principale, qui a été utilisé dans de très nombreux jeux pour les niveaux de forêt ou de grotte, comme par exemple Donkey Kong Country ou Echo the dolphin. 
+Version simplifiée du thème "Forest". Il s'agit d'un thème léger, avec des influences tribales. J'utilise l'instrument "Celesta" en mélodie principale, qui a été utilisée dans de très nombreux jeux pour les niveaux de forêt ou de grotte comme par exemple Donkey Kong Country ou Echo the dolphin. 
 Pour cette intro, j'ai créé un dialogue entre la basse et la mélodie pour créer une atmosphère plutôt calme. L'effet est renforcé par le tempo relativement lent par rapport au thème principal.  
 
 ### Forest
@@ -47,12 +47,5 @@ La boucle est également bien plus longue. Grâces aux percussions posées dans 
 
 https://user-images.githubusercontent.com/44612207/163715295-1e0eea53-3adc-4f93-83c0-08ff0d9c5cc7.mp4
 
-Une autre variante du thème de la forêt, lorsque Froggy rentre dans la grotte. Proche de l'intro dans l'idée, je n'ai pas diminué le tempo pour garder du dynamisme. J'ai également rajouté l'instrument "Twang", un grand classique du jeu vidéo 16bits, comme une mélodie et elle dialogue avec la mélodie principale.  
+Une autre variante du thème de la forêt, lorsque Froggy rentre dans la grotte. Proche de l'intro dans l'idée, je n'ai pas diminué le tempo pour garder du dynamisme. J'ai également rajouté l'instrument "Twang", un grand classique du jeu vidéo 16bits utilisé dans les grottes ou les marais.   
 Pour donner une impression de ralentissement sans toucher au tempo, j'ai basculer le temps fort de la percussion près troisième temps, tout en restant légèrement décalé du temps plein. 
-
-
-
-
-
-
-
