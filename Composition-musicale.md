@@ -32,7 +32,17 @@ La rythmiques est saccadé sur un Shuffle au début du morceaux pour enchaîner 
 
 https://user-images.githubusercontent.com/44612207/163714885-d8ab041e-d31d-474e-b3d6-ccbecc0a8eda.mp4
 
-Version simplifiée du thème "Forest". Il s'agit d'un th
+Version simplifiée du thème "Forest". Il s'agit d'un thème léger, avec des influences tribales. J'utilise l'instrument "Celesta" en mélodie principale, qui a été utilisé dans de très nombreux jeux pour les niveaux de forêt ou de grotte, comme par exemple Donkey Kong Country ou Echo the dolphin. 
+Pour cette intro, j'ai créé un dialogue entre la basse et la mélodie pour créer une atmosphère plutôt calme. L'effet est renforcé par le tempo relativement lent par rapport au thème principal. 
+
+### Forest
+
+https://user-images.githubusercontent.com/44612207/163715129-56c7cf31-d2ce-4fb7-a2ee-79aad2b30af4.mp4
+
+Le tempo plus élevé, le rajout des percussions et la synchronisation entre les basses et la mélodie rendent le thème bien plus dynamique et vivant. On retrouve les éléments de l'intro, mais avec de nombreuses notes supplémentaires. La boucle est également bien plus longue. Grâces aux percussions, le côté tribal est renforcé. 
+
+
+
 
 
 
