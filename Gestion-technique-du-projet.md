@@ -22,9 +22,9 @@ Le projet suit l'arborescence suivante :
 > * World
 > > * Grid
 > > * Props
-* > ReloadPositons
-* > (Scripts)
-* > Other
+> * ReloadPositons
+> * (Scripts)
+> * Other
 * Scripts
 
 # Définitions
