@@ -19,7 +19,3 @@ https://user-images.githubusercontent.com/44612207/163714368-3d68fb03-606f-4c17-
 
 Inspiré par les tous premiers jeux vidéos sur borne arcade et sur console 8 bit, j'ai créé cette chanson dans une gamme majeure afin d'avoir un côté gai et enjoué, le tout sur une gamme A dans les aigües. La rythmique est intentionnellement saturée pour donné cet effet si particulier des basses sur ATARI 2600 ou encore sur Master system.
 J'ai repris dans l'idée un mélange entre l'introduction d'Alex Kidd et un côté très années 90 dans l'ère des tortues ninja et de Battle Toads. Un clin d'œil à notre héro qui est une grenouille. 
- 
-
-
-
