@@ -1,13 +1,13 @@
 # Composition musicale ♪  
 _Jean-Loup MANSOUR_
 
-Toutes les musiques du jeu on été composée entièrement par moi-même. Pour cela je me suis servi de BeepBox, un outil en ligne permettant de composer de la musique en 8 et 16 bits avec une grosse bibliothèque de son retro. Cet outil est très complet et permet de créer des compositions complexes. 
+Toutes les musiques du jeu on été composée entièrement par moi-même. Pour cela je me suis servi de BeepBox, un outil en ligne permettant de composer de la musique en 8 et 16 bits avec une grosse bibliothèque de sons retro. Cet outil est très complet et permet de créer des compositions complexes. 
 
 ![BeepBox](https://user-images.githubusercontent.com/44612207/163713047-85cd7107-d878-47c0-a625-b9dee5e3529c.png)
 
 ## Fonctionnement 
 
-BeepBox permet de créer des boucles, allant de 1 jusqu'à 16 samples d'une mesure. Le but est d'imiter les limitations techniques de l'époque des consoles 8 et 16 bits. 
+BeepBox permet de créer des boucles, allant de 1 jusqu'à 16 mesures différentes. Le but est d'imiter les limitations techniques de l'époque des consoles 8 et 16 bits. 
 
 Il ne reste plus qu'à choisir des instruments pour chaque piste, jusqu'à 16 pistes différentes.
 
