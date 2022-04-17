@@ -46,7 +46,7 @@ Le tempo plus élevé, le rajout des percussions et la synchronisation entre les
 https://user-images.githubusercontent.com/44612207/163715295-1e0eea53-3adc-4f93-83c0-08ff0d9c5cc7.mp4
 
 Une autre variante du thème de la forêt, lorsque Froggy rentre dans la grotte. Proche de l'intro dans l'idée, je n'ai pas diminué le tempo pour garder du dynamisme. J'ai également rajouté l'instrument "Twang", un grand classique du jeu vidéo 16bits, comme une mélodie et elle dialogue avec la mélodie principale. 
-Pour donner une impression de ralentissement sans toucher au tempo, j'ai basculer le temps fort de la percussion sur le troisième temps. 
+Pour donner une impression de ralentissement sans toucher au tempo, j'ai basculer le temps fort de la percussion près troisième temps, tout en restant légèrement décalé du temps plein. 
 
 
 
