@@ -11,7 +11,7 @@ BeepBox permet de créer des boucles, allant de 1 jusqu'à 16 mesures différent
 
 Il ne reste plus qu'à choisir des instruments pour chaque piste, jusqu'à 16 pistes différentes.
 
-## Inspiration 
+## Play list 
 
 ### Menu principal 
 
