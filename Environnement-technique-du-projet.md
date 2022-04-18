@@ -14,18 +14,18 @@ Le projet suit l'arborescence suivante :
 * Sandbox
 * Scenes
   * GameManager
-    * Level1
-      * Checkpoints
-      * ReloadPositons
-      * Player
-      * GUI
-      * Cameras
-      * Lights
-      * World
-        * Grid
-        * Props
-      * Other
-    * Level2
+  * Level1
+    * Checkpoints
+    * ReloadPositons
+    * Player
+    * GUI
+    * Cameras
+    * Lights
+    * World
+      * Grid
+      * Props
+    * Other
+  * Level2
 [...]
 * Scripts
 
