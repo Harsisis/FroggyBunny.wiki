@@ -8,6 +8,7 @@ Le projet suit l'arborescence suivante :
   * SFX
 * Materials
 * Plugins (cible par défaut des plugins dans Unity)
+* Sprites
 * Prefabs
 * Resources
 * Textures
@@ -52,7 +53,10 @@ Contient les éléments de décors et les objets ayant une physique du niveau.
 A pour enfants les éléments qui doivent revenir à leur place initiale lors de la mort du joueur pour éviter le Soft Lock.
 
 ## Prefabs 
-Contient les éléments préfabriqués d'un GameObject (sprite, animations associées, sons associés...)
+Contient les éléments préfabriqués d'un GameObject (sprite, animations associées, sons associés...). Il s'agit d'une source, et les éléments de se dossier doivent être copiés lors de leur utilisation.
+
+## Sprites
+Suit la logique de Prefabs mais uniquement avec des sprites.
 
 ## GUI
 Contient tous les éléments de L'UI.
