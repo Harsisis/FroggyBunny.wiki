@@ -24,7 +24,6 @@ Le projet suit l'arborescence suivante :
 > > * Grid
 > > * Props
 > * ReloadPositons
-> * (Scripts)
 > * Other
 * Scripts
 
