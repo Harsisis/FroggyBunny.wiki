@@ -58,8 +58,12 @@ On mettra des éléments tel que "Transition" qui permet de faire la transition 
 
 ## Script 
 
-Contient la totalité des Scripts du jeu. Si des scripts sont spécifiques à un niveau, il faudra alors rajouter un nouveau "Script" dans ses enfants.
+Contient la totalité des Scripts personnalisés du jeu.
 
 ## Sandbox
 
 Cet élément est à placer dans le gitignore. Il s'agit de tous les tests personnels en local.
+
+## Level
+
+C'est ici que sont présentes les différentes scènes.
