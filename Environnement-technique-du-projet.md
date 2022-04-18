@@ -31,7 +31,11 @@ Le projet suit l'arborescence suivante :
 
 ## Manager
 
-Les éléments fonctionnels sont présent dans le dossier "Management" de chaque scène, puis dans l'objet "GameManager". C'est dans cet objet que sont affiliés les scripts liés à la scène entière tel que le "Dont Destroy On Load", Audio Manager" ou encore le "Game Over Manager".
+Les éléments fonctionnels sont présent dans le dossier "Management", puis dans l'objet "GameManager". C'est dans cet objet que sont affiliés les scripts liés à la scène entière tel que le "Dont Destroy On Load", Audio Manager" ou encore le "Game Over Manager".
+
+### Dont Destroy On Load
+
+Cet élément contient tout ce qui ne doit pas être détruit lors de la destruction d'une scène. Elle ne sera détruite que lors du retour au menu principal.
 
 ## Player
 Mise en place de tous les scripts liés directement au joueur et à son gameplay (Mouvement, Barre de vie, Drag and Drop...)
