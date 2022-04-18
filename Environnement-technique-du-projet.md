@@ -13,7 +13,7 @@ Le projet suit l'arborescence suivante :
 * Textures
 * Sandbox
 * Scenes
-* > Levels
+* * Levels
 * > > GameManager
 * > > Level1
 * > > > Checkpoints
