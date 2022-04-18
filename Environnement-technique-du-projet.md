@@ -14,7 +14,8 @@ Le projet suit l'arborescence suivante :
 * Sandbox
 * Scenes
 > * Levels
-> * Checkpoints
+> > * Checkpoints
+> > * ReloadPositons
 > * Player
 > * Management
 > * GUI
@@ -23,7 +24,6 @@ Le projet suit l'arborescence suivante :
 > * World
 > > * Grid
 > > * Props
-> * ReloadPositons
 > * Other
 * Scripts
 
