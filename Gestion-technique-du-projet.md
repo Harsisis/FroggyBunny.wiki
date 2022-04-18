@@ -13,6 +13,7 @@ Le projet suit l'arborescence suivante :
 * Textures
 * Sandbox
 * Scenes
+> * Level
 > * Checkpoints
 > * Player
 > * Management
