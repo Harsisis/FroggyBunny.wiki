@@ -17,7 +17,7 @@ Le projet suit l'arborescence suivante :
 > > * Checkpoints
 > > * ReloadPositons
 > * Player
-> * Management
+> * GameManager
 > * GUI
 > * Cameras
 > * Lights
@@ -31,7 +31,7 @@ Le projet suit l'arborescence suivante :
 
 ## Manager
 
-Les éléments fonctionnels sont présent dans le dossier "Management", puis dans l'objet "GameManager". C'est dans cet objet que sont affiliés les scripts liés à la scène entière tel que le "Dont Destroy On Load", Audio Manager" ou encore le "Game Over Manager".
+C'est dans cet objet que sont affiliés les scripts liés à la scène entière tel que le "Dont Destroy On Load", Audio Manager" ou encore le "Game Over Manager".
 
 ### Dont Destroy On Load
 
