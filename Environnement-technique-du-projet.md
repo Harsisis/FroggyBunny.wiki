@@ -31,7 +31,7 @@ Le projet suit l'arborescence suivante :
 
 # Définitions
 
-## Manager
+## GameManager
 
 C'est dans cet objet que sont affiliés les scripts liés à la scène entière tel que le "Dont Destroy On Load", Audio Manager" ou encore le "Game Over Manager".
 
