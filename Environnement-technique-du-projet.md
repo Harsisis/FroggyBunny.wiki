@@ -14,11 +14,11 @@ Le projet suit l'arborescence suivante :
 * Sandbox
 * Scenes
 * > Levels
+* > > GameManager
 * > > Level1
 * > > > Checkpoints
 * > > > ReloadPositons
 * > > > Player
-* > > > GameManager
 * > > > GUI
 * > > > Cameras
 * > > > Lights
