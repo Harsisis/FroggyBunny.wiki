@@ -4,7 +4,7 @@ Le projet suit l'arborescence suivante :
 
 * Animations
 * Audio
-* > Music
+ * Music
 * > SFX
 * Materials
 * Plugins (cible par défaut des plugins dans Unity)
