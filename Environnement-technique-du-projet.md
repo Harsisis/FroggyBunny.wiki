@@ -5,7 +5,7 @@ Le projet suit l'arborescence suivante :
 * Animations
 * Audio
   * Music
-* > SFX
+  * SFX
 * Materials
 * Plugins (cible par défaut des plugins dans Unity)
 * Prefabs
@@ -13,20 +13,19 @@ Le projet suit l'arborescence suivante :
 * Textures
 * Sandbox
 * Scenes
-* * Levels
-* > > GameManager
-* > > Level1
-* > > > Checkpoints
-* > > > ReloadPositons
-* > > > Player
-* > > > GUI
-* > > > Cameras
-* > > > Lights
-* > > > World
-* > > > > Grid
-* > > > > Props
-* > > > Other
-* > > Level2
+  * GameManager
+    * Level1
+      * Checkpoints
+      * ReloadPositons
+      * Player
+      * GUI
+      * Cameras
+      * Lights
+      * World
+        * Grid
+        * Props
+      * Other
+    * Level2
 [...]
 * Scripts
 
