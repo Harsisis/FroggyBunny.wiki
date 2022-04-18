@@ -31,7 +31,7 @@ Le projet suit l'arborescence suivante :
 
 ## Manager
 
-Les éléments fonctionnels de chaque scènes sont présent dans le dossier "Management" de chaque scène, puis dans l'objet "GameManager". C'est dans cet objet que sont affiliés les scripts liés à la scène entière tel que le "Dont Destroy On Load", Audio Manager" ou encore le "Game Over Manager".
+Les éléments fonctionnels sont présent dans le dossier "Management" de chaque scène, puis dans l'objet "GameManager". C'est dans cet objet que sont affiliés les scripts liés à la scène entière tel que le "Dont Destroy On Load", Audio Manager" ou encore le "Game Over Manager".
 
 ## Player
 Mise en place de tous les scripts liés directement au joueur et à son gameplay (Mouvement, Barre de vie, Drag and Drop...)
@@ -57,4 +57,8 @@ On mettra des éléments tel que "Transition" qui permet de faire la transition 
 
 ## Script 
 
-Contient la totalité des Scripts du jeu. Si des scripts sont spécifiques à un niveau, il faudra alors rajouter un nouveau "Script" dans ses enfants. 
+Contient la totalité des Scripts du jeu. Si des scripts sont spécifiques à un niveau, il faudra alors rajouter un nouveau "Script" dans ses enfants.
+
+## Sandbox
+
+Cet élément est à placer dans le gitignore. Il s'agit de tous les tests personnels en local.
