@@ -4,8 +4,8 @@ Le projet suit l'arborescence suivante :
 
 * Animations
 * Audio
-> * Music
-> * SFX
+* > Music
+* > SFX
 * Materials
 * Plugins (cible par défaut des plugins dans Unity)
 * Prefabs
@@ -13,18 +13,21 @@ Le projet suit l'arborescence suivante :
 * Textures
 * Sandbox
 * Scenes
-> * Levels
-> > * Checkpoints
-> > * ReloadPositons
-> * Player
-> * GameManager
-> * GUI
-> * Cameras
-> * Lights
-> * World
-> > * Grid
-> > * Props
-> * Other
+* > Levels
+* > > Level1
+* > > > Checkpoints
+* > > > ReloadPositons
+* > > > Player
+* > > > GameManager
+* > > > GUI
+* > > > Cameras
+* > > > Lights
+* > > > World
+* > > > > Grid
+* > > > > Props
+* > > > Other
+* > > Level2
+[...]
 * Scripts
 
 # Définitions
@@ -70,3 +73,5 @@ Cet élément est à placer dans le gitignore. Il s'agit de tous les tests perso
 ## Level
 
 C'est ici que sont présentes les différentes scènes.
+
+
