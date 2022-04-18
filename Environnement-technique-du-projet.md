@@ -40,7 +40,7 @@ C'est dans cet objet que sont affiliés les scripts liés à la scène entière 
 Cet élément contient tout ce qui ne doit pas être détruit lors de la destruction d'une scène. Elle ne sera détruite que lors du retour au menu principal.
 
 ## Player
-Mise en place de tous les scripts liés directement au joueur et à son gameplay (Mouvement, Barre de vie, Drag and Drop...)
+Mise en place de tous les scripts liés directement au joueur et à son gameplay (Mouvement, Drag and Drop...)
 
 ## Grid
 Contient les tiles du niveau. 
