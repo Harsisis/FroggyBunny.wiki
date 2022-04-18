@@ -73,8 +73,3 @@ Contient la totalité des Scripts personnalisés du jeu.
 
 Cet élément est à placer dans le gitignore. Il s'agit de tous les tests personnels en local.
 
-## Level
-
-C'est ici que sont présentes les différentes scènes.
-
-
