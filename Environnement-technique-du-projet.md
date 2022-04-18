@@ -14,7 +14,7 @@ Le projet suit l'arborescence suivante :
 * Sandbox
 * Scenes
   * GameManager
-  * Level1
+  * Level1 (scene)
     * Checkpoints
     * ReloadPositons
     * Player
@@ -25,7 +25,7 @@ Le projet suit l'arborescence suivante :
       * Grid
       * Props
     * Other
-  * Level2
+  * Level2 (scene)
 [...]
 * Scripts
 
