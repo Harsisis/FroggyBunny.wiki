@@ -34,7 +34,7 @@ Le projet suit l'arborescence suivante :
 
 ## GameManager
 
-C'est dans cet objet que sont affiliés les scripts liés à la scène entière tel que le "Dont Destroy On Load", Audio Manager" ou encore le "Game Over Manager".
+C'est dans cet objet que sont affiliés les scripts communs à toutes les scènes, tel que le "Dont Destroy On Load", Audio Manager" ou encore le "Game Over Manager".
 
 ### Dont Destroy On Load
 
