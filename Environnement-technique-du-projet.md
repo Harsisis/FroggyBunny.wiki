@@ -38,7 +38,7 @@ C'est dans cet objet que sont affiliés les scripts communs à toutes les scène
 
 * ### Dont Destroy On Load
 
-Cet élément contient tout ce qui ne doit pas être détruit lors de la destruction d'une scène. Elle ne sera détruite que lors du retour au menu principal.
+  Cet élément contient tout ce qui ne doit pas être détruit lors de la destruction d'une scène. Elle ne sera détruite que lors du retour au menu principal.
 
 ## Player
 Mise en place de tous les scripts liés directement au joueur et à son gameplay (Mouvement, Drag and Drop...)
