@@ -36,7 +36,7 @@ Le projet suit l'arborescence suivante :
 
 C'est dans cet objet que sont affiliés les scripts communs à toutes les scènes, tel que le "Dont Destroy On Load", Audio Manager" ou encore le "Game Over Manager".
 
-### Dont Destroy On Load
+* ### Dont Destroy On Load
 
 Cet élément contient tout ce qui ne doit pas être détruit lors de la destruction d'une scène. Elle ne sera détruite que lors du retour au menu principal.
 
