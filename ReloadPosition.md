@@ -14,7 +14,7 @@ Très simple d'utilisation, il suffit que vous preniez n'importe quel objet qui 
 
 ## Fonctionnement 
 
-Lorsque le jeu est lancé, un "DataTable" est créé avec le nom des objets dans la colonne "Name", sa position Y dans la colonne "PositionY" et sa position X dans la colonne "PositionX". 
+Lorsque le jeu est lancé, un "DataTable" est créé avec leur noms dans la colonne "Name", leur positions Y dans la colonne "PositionY" et leur positions X dans la colonne "PositionX". 
 
 Il ne reste plus qu'à appeler le getter "getNamesAndPositions" pour obtenir cette liste et l'utiliser.
 
