@@ -4,9 +4,9 @@ Premièrement, je vais vous expliquer comment mettre en place une abeille et son
 Puis deuxièmement, comment mettre en place l'animation de l'abeille puis celle du projectile.
 Troisièmement, comment synchroniser les deux animations.
 
-## Mise en place d'une abeille accompagné par son projectile
+## Mise en place d'une abeille accompagné par son son projectile accompagné par son script Shot
 
-### Voici les étapes à réaliser pour mettre en place les Gameobject dans Scene.
+### Les étapes à réaliser pour mettre en place les Gameobject dans Scene.
 
 * Se déplacer dans l'onglet Project de Unity.
 
@@ -38,7 +38,7 @@ Troisièmement, comment synchroniser les deux animations.
 
   ![222](https://user-images.githubusercontent.com/91696201/164213351-43ad37df-0711-49ac-807d-4b8e4c730c1e.PNG)
 
-### Voici comment grouper le GameObject Bee (Abeille) et Bullet (Projectile).
+### Grouper le GameObject Bee (Abeille) et Bullet (Projectile).
 
 * Se déplacer dans l'onglet Hierarchy de Unity.
   
@@ -54,7 +54,9 @@ Troisièmement, comment synchroniser les deux animations.
 
 * Bullet (Projectile) est le projectile.
 
-### Modification de Bee.
+## Mise en place de l'animation de l'abeille et du projectile
+
+### Animation de Bee.
 
 * Dans l'onglet Animation, il faut créer une Animation.
 
@@ -74,7 +76,7 @@ Troisièmement, comment synchroniser les deux animations.
 
   ![3 3](https://user-images.githubusercontent.com/91696201/164211436-9bd8bba9-718f-48b6-bb49-30766aec1de4.PNG)
 
-### Modification de Bullet.
+### Animation et modification de Bullet.
 
 * Dans l'onglet Animation, il faut créer une Animation.
 
