@@ -33,11 +33,11 @@ Tout ce qui est lié à la barre de vie mais également à la mort et au respawn
 * Quand un ennemi touche le joueur, il doit donc faire baisser directement l'instance de PlayerHealth.healthBar via la méthode "TakeDamage" prenant comme propriété un entier représentant les dégâts subis.
 * La méthode "Die()" tue le joueur. Si l'attribut "showMenu" est égal à "True", alors le menu s'affiche. Sinon, il faut lancer la méthode "Respawn()". 
 * La méthode "Respawn()" fait de nombreuses manipulations : 
- * Elle remonte la barre de vie à 100.
- * Elle remet les éléments de "ReloadPositions" à leurs places initiales.
- * Elle remet les GameObjects ayant le tag "resetOnDeath" à leur état initial 
- * Elle ajuste le zoom au niveau initial
-* > Elle remet en place la physique du joueur. 
+  * Elle remonte la barre de vie à 100.
+  * Elle remet les éléments de "ReloadPositions" à leurs places initiales.
+  * Elle remet les GameObjects ayant le tag "resetOnDeath" à leur état initial 
+  * Elle ajuste le zoom au niveau initial
+  * Elle remet en place la physique du joueur. 
 * La méthode TakeDamage tue le joueur et le fait respawn si sa barre de vie est inférieure ou égale à zéro. Sinon, elle fait perdre de la vie et donne une période d'invincibilité au joueur. 
 * HealPlayer fonctionne comme TakeDamage mais pour récupérer de la vie. 
 
