@@ -28,7 +28,11 @@ Troisièmement, comment synchroniser les deux animations.
 
 ### Voici comment grouper le GameObject Bee (Abeille) et Bullet (Projectile).
 
-![1](https://user-images.githubusercontent.com/91696201/164196953-6b5abf62-3ddf-4b16-9290-7c80a76aeba7.PNG)
+* Se déplacer dans l'onglet Hierarchy de Unity.
+  
+  ![2 0](https://user-images.githubusercontent.com/91696201/164202098-3e077fbe-faef-41f6-9c70-64b9d5234fb6.PNG)
+
+  ![1](https://user-images.githubusercontent.com/91696201/164196953-6b5abf62-3ddf-4b16-9290-7c80a76aeba7.PNG)
 
 * Group Bee(s) sert à grouper le ou les GameObject Bee et Projectile(s).
 
