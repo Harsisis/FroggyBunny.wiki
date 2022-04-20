@@ -82,6 +82,8 @@ Troisièmement, comment synchroniser les deux animations.
 
 * Cliquez sur le bouton Rec, puis déplacer légèrement vers le bas Bullet pour enregistrer une première frame.
 
+  ![3 1](https://user-images.githubusercontent.com/91696201/164223939-85b14d0c-0e06-41da-b6fc-31595b1d5ee3.PNG)
+
 * Cliquez une seconde fois sur le bouton Rec pour enregistrer.
 
 * Cliquez une troisième fois sur le bouton Rec puis déplacer Bullet jusqu'à sa destination (légèrement dans le sol).
@@ -92,9 +94,18 @@ Troisièmement, comment synchroniser les deux animations.
 
 * Sélectionnez ces deux frames puis déplacez les jusqu'à ce que la première frame soit à 0.50.
 
+  ![4 3](https://user-images.githubusercontent.com/91696201/164224367-012c9a14-387a-4ed7-b328-2a12eb140c93.PNG)
+
 * Ajoutez un composant du type CapsuleCollider2D.
+
+  ![4 4](https://user-images.githubusercontent.com/91696201/164224739-19463d5e-1f66-4f7a-9183-618da7f23901.PNG)
 
 * Cliquez sur le bouton Edit Collider pour modifier la zone de collision.
 
   Faite en sorte que la taille du collider soit à la même taille que Bullet.
 
+  ![4 5](https://user-images.githubusercontent.com/91696201/164224808-eede0d76-a282-42c3-9f62-79a488b5d6d5.PNG)
+
+* Ajouter le script Shot depuis le bouton Add Component et cocher la checkbox Actived The Damage.
+
+  ![4 6](https://user-images.githubusercontent.com/91696201/164225295-f0f9eb6d-5642-45c1-b216-acc23748c1a2.PNG)
