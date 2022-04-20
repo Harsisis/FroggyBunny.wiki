@@ -311,7 +311,7 @@ public class GameOverManager : MonoBehaviour
 ## DeathZone 
 
 ### Description 
-Lance simplement la méthode DieAndRespawnWithoutMenu() de l'instance de PlayerHealth lorsque le joueur touche une Death Zone. 
+Lance simplement la méthode DieAndRespawnWithoutMenu() de l'instance de PlayerHealth lorsque le joueur touche une Death Zone. Le script doit être rattaché à la zone de trigger. 
 
 ### Code complet 
 
