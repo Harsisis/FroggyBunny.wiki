@@ -1,10 +1,10 @@
-# 🐝 Abeille et Projectile 🐝 
+# 🐝 Abeille et Projectiles 🐝 
 
-Premièrement, je vais vous expliquer comment mettre en place une abeille et son projectile accompagné par son script Shot.
+Mettre en place une abeille et son projectile accompagnée par son script Shot.
 Puis deuxièmement, comment mettre en place l'animation de l'abeille puis celle du projectile.
 Troisièmement, comment synchroniser les deux animations.
 
-## Mise en place d'une abeille accompagné par son son projectile accompagné par son script Shot
+## Mise en place d'une abeille et de son projectile en utilisant le script Shot
 
 ### Les étapes à réaliser pour mettre en place les Gameobject dans Scene.
 
