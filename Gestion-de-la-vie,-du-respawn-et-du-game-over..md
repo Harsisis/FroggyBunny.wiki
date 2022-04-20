@@ -26,9 +26,9 @@ Tout ce qui est lié à la barre de vie mais également à la mort et au respawn
 * FadeSystem
 * ResetOnDeath
 
-## Utilisation 
+### Utilisation 
 
-* Lors de l'appui sur la touche "H", le joueur est tué instantanément. Ceci est une sécurité supplémentaire contre le Soft Lock. 
+* Lors de l'appui sur la touche "h", le joueur est tué instantanément. Ceci est une sécurité supplémentaire contre le Soft Lock. 
 * Le maximum de PV attribué au joueur est de 100. 
 * Quand un ennemi touche le joueur, il doit donc faire baisser directement l'instance de PlayerHealth.healthBar via la méthode "TakeDamage" prenant comme propriété un entier représentant les dégâts subis.
 * La méthode "Die()" tue le joueur. Si l'attribut "showMenu" est égal à "True", alors le menu s'affiche. Sinon, il faut lancer la méthode "Respawn()". 
@@ -40,8 +40,9 @@ Tout ce qui est lié à la barre de vie mais également à la mort et au respawn
   * Elle remet en place la physique du joueur. 
 * La méthode TakeDamage tue le joueur et le fait respawn si sa barre de vie est inférieure ou égale à zéro. Sinon, elle fait perdre de la vie et donne une période d'invincibilité au joueur. 
 * HealPlayer fonctionne comme TakeDamage mais pour récupérer de la vie. 
+* DieAndRespawnWithoutMenu est une méthode simple permettant de lancer la méthode "Die()" et "Respawn()" et de créer un temps d'attente entre les deux (IEnumerator). 
 
-## Code complet
+### Code complet
 
 ``` C# 
 using UnityEngine;
@@ -226,4 +227,112 @@ public class PlayerHealth : MonoBehaviour
     }
 }
 ```
- 
+
+
+***
+
+
+## GameOverManager
+
+### Description 
+
+Contient les méthodes liés au menu de Game Over. instanciée au lancement du jeu, il faut appeler ses méthodes via cette instance. 
+
+### Utilisation
+
+* OnPlayerDeath est une méthode permettant de faire apparaître le menu après le Game Over. Il détruit complétement la session, il est donc à utiliser lorsque le joueur de recommencer le niveau depuis le début. 
+* La méthode RetryButton permet de recommencer le niveau en cours. 
+* MainMenuButton() permet de retourner au menu principal. A partir de là, le joueur recommencera forcément au niveau 1.
+* QuitButton et la méthode permettant de quitter le jeu. 
+
+### Code complet 
+
+``` C# 
+using System.Collections;
+using UnityEngine.SceneManagement;
+using UnityEngine;
+
+public class GameOverManager : MonoBehaviour
+{
+    public GameObject gameOverUI;
+
+    public static GameOverManager instance;
+
+    private void Awake()
+    {
+        if (instance != null)
+        {
+            Debug.LogWarning("Il y a plus d'une instance de GameOverManager dans la scène");
+            return;
+        }
+
+        instance = this;
+    }
+
+    public void OnPlayerDeath()
+    {
+        if(CurrentSceneManager.instance.isPlayerPresentByDefault)
+        {
+            DontDestroyOnLoadScene.instance.RemoveFromDontDestroyOnLoad();
+        }
+
+        StartCoroutine(DelayBeforeMenuAppears());
+    }
+
+    public IEnumerator DelayBeforeMenuAppears()
+    {
+        yield return new WaitForSeconds(0.8f);
+        gameOverUI.SetActive(true);
+    }
+
+    public void RetryButton()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        PlayerHealth.instance.Respawn();
+        gameOverUI.SetActive(false);
+    }
+
+    public void MainMenuButton()
+    {
+        DontDestroyOnLoadScene.instance.RemoveFromDontDestroyOnLoad();
+        SceneManager.LoadScene("Menu");
+    }
+
+    public void QuitButton()
+    {
+        Application.Quit();
+    }
+}
+```
+
+***
+
+
+## DeathZone 
+
+### Description 
+Lance simplement la méthode DieAndRespawnWithoutMenu() de l'instance de PlayerHealth lorsque le joueur touche une Death Zone. 
+
+### Code complet 
+
+```C# 
+using UnityEngine;
+
+public class DeathZone : MonoBehaviour
+{
+    private PlayerHealth PlayerHealthInstance;
+
+    private void Awake()
+    {
+        PlayerHealthInstance = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerHealth>();
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if(collision.CompareTag("Player"))
+        {
+            StartCoroutine(PlayerHealthInstance.DieAndRespawnWithoutMenu());
+        }
+    }
+}
+```
