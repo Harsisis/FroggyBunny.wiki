@@ -236,11 +236,11 @@ public class PlayerHealth : MonoBehaviour
 
 ### Description 
 
-Contient les méthodes liés au menu de Game Over. instanciée au lancement du jeu, il faut appeler ses méthodes via cette instance. 
+Contient les méthodes liés au menu de Game Over. Il faut appeler ses méthodes via son instance, faite automatiquement au lancement du jeu. Le script se rattache à l'objet GameManager. 
 
 ### Utilisation
 
-* OnPlayerDeath est une méthode permettant de faire apparaître le menu après le Game Over. Il détruit complétement la session, il est donc à utiliser lorsque le joueur de recommencer le niveau depuis le début. 
+* OnPlayerDeath est une méthode permettant de faire apparaître le menu après le Game Over. Il détruit complétement la session, il est donc à utiliser lorsque le joueur doit recommencer le niveau depuis le début. 
 * La méthode RetryButton permet de recommencer le niveau en cours. 
 * MainMenuButton() permet de retourner au menu principal. A partir de là, le joueur recommencera forcément au niveau 1.
 * QuitButton et la méthode permettant de quitter le jeu. 
