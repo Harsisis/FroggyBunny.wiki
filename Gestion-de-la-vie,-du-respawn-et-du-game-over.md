@@ -24,7 +24,6 @@ Tout ce qui est lié à la barre de vie mais également à la mort et au respawn
 * ReloadPositions
 * Zoom
 * FadeSystem
-* ResetOnDeath
 
 ### Utilisation 
 
