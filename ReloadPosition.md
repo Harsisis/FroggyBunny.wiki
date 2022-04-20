@@ -2,7 +2,7 @@
 
 ## Description
 
-Ce script à pour but de remettre à leur positions initiale les éléments qui doivent l'être lors de la mort du joueur afin d'éviter le Soft Lock.
+Ce script à pour but de remettre à leur positions initiales les éléments qui doivent l'être lors de la mort du joueur afin d'éviter le Soft Lock.
 
 ## Utilisation
 
