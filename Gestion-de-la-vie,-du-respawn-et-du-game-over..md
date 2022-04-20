@@ -243,7 +243,7 @@ Contient les méthodes liés au menu de Game Over. Il faut appeler ses méthodes
 * OnPlayerDeath est une méthode permettant de faire apparaître le menu après le Game Over. Il détruit complétement la session, il est donc à utiliser lorsque le joueur doit recommencer le niveau depuis le début. 
 * La méthode RetryButton permet de recommencer le niveau en cours. 
 * MainMenuButton() permet de retourner au menu principal. A partir de là, le joueur recommencera forcément au niveau 1.
-* QuitButton et la méthode permettant de quitter le jeu. 
+* QuitButton est la méthode permettant de quitter l'application. 
 
 ### Code complet 
 
