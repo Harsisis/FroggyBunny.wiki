@@ -68,7 +68,7 @@ Troisièmement, comment synchroniser les deux animations.
 
 * Glisser déposer les Assets de Attack (36x34) dans l'onglet Animation, puis les placer entre 0 et 0.50.
   
-  Ajoutez une deuxième fois le premier Asset de Attack (36x34) à 1.50.
+  Ajouter une deuxième fois le premier Asset de Attack (36x34) à 1.50.
 
   ![3 2](https://user-images.githubusercontent.com/91696201/164208865-e5ff01bd-1890-424b-8e98-2e9b08eb898f.PNG)
   
