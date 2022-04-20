@@ -22,9 +22,21 @@ Troisièmement, comment synchroniser les deux animations.
   
   ![1 4](https://user-images.githubusercontent.com/91696201/164200532-fda62e09-0111-400b-8856-26d7cbc0d059.PNG)
 
+* Mettre Bee en couche 5.  
+
+  ![111](https://user-images.githubusercontent.com/91696201/164213239-a06d82e8-fbff-47ca-be25-3bfd79321fdf.PNG)
+
 * De même pour le groupe "Bullet".
 
   ![1 5](https://user-images.githubusercontent.com/91696201/164200815-c8f1c58a-800c-4f97-90c3-4d136c165dc1.PNG)
+
+* Placer Bullet au milieu de Bee.
+
+  ![4 1](https://user-images.githubusercontent.com/91696201/164213688-6d12f526-5435-48ea-b8c9-349451683003.PNG)
+
+* Mettre Bullet en couche 4.
+
+  ![222](https://user-images.githubusercontent.com/91696201/164213351-43ad37df-0711-49ac-807d-4b8e4c730c1e.PNG)
 
 ### Voici comment grouper le GameObject Bee (Abeille) et Bullet (Projectile).
 
@@ -61,3 +73,28 @@ Troisièmement, comment synchroniser les deux animations.
 * Puis tester l'animation en cliquant sur le bouton Play.
 
   ![3 3](https://user-images.githubusercontent.com/91696201/164211436-9bd8bba9-718f-48b6-bb49-30766aec1de4.PNG)
+
+### Modification de Bullet.
+
+* Dans l'onglet Animation, il faut créer une Animation.
+
+  ![3 1](https://user-images.githubusercontent.com/91696201/164206273-7791ca62-06b1-43a4-8adf-bd571d8d123a.PNG)
+
+* Cliquez sur le bouton Rec, puis déplacer légèrement vers le bas Bullet pour enregistrer une première frame.
+
+* Cliquez une seconde fois sur le bouton Rec pour enregistrer.
+
+* Cliquez une troisième fois sur le bouton Rec puis déplacer Bullet jusqu'à sa destination (légèrement dans le sol).
+
+* Cliquez une quatrième fois sur le bouton Rec pour enregistrer la deuxième frame.
+
+* Dans l'onglet Animation, mettez un écart de 1.00 entre les deux frames.
+
+* Sélectionnez ces deux frames puis déplacez les jusqu'à ce que la première frame soit à 0.50.
+
+* Ajoutez un composant du type CapsuleCollider2D.
+
+* Cliquez sur le bouton Edit Collider pour modifier la zone de collision.
+
+  Faite en sorte que la taille du collider soit à la même taille que Bullet.
+
