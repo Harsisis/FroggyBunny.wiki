@@ -9,7 +9,7 @@
 ### Description 
 
 PlayerHealth est un script à rattacher directement au joueur et qui s'instancie au démarrage du jeu. 
-Tout ce qui est lié à la barre de vie mais également à la mort et au respawn du joueur sont gérés directement dans ce dossier. 
+Tout ce qui est lié à la barre de vie mais également à la mort et au respawn du joueur sont gérés directement dans ce script. 
 
 **Ce script centralise donc tous les éléments liés aux dégâts, au respawn et à la mort du joueur.**
 
