@@ -1,4 +1,3 @@
-# Composition musicale ♪  
 _Jean-Loup MANSOUR_
 
 Toutes les musiques du jeu on été composée entièrement par moi-même. Pour cela je me suis servi de BeepBox, un outil en ligne permettant de composer de la musique en 8 et 16 bits avec une grosse bibliothèque de sons retro. Cet outil est très complet et permet de créer des compositions complexes. 
