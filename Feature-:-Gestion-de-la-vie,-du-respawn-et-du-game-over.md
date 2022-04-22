@@ -1,9 +1,3 @@
-# Gestion de la vie, du respawn et du game over :green_heart:
-
-
-***
-
-
 ## PlayerHealth 
 
 ### Description 
