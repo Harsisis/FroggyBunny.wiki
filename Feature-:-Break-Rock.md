@@ -16,4 +16,4 @@ Chaque clic casse un peu le caillou (en réalité, l'image change pour arriver s
 Le script contient un gestionnaire d'"assets", qui va charger les "sprites" (images) une à une à chaque fois qu'on clique sur le rocher.
 Il faut donc présélectionner les images à charger lors du clic et la taille du tableau d'images.
 A la fin du tableau, le script détruit le game object ce qui permet au joueur de passer.
-Il a été question de gestion de tag pour éviter de détruire le caillou en cliquant dans le vide, ou sur un autre object.
+Il a été question de gestion de tag "BreakableRock" pour éviter de détruire le caillou en cliquant dans le vide, ou sur un autre object.
