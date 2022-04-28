@@ -14,8 +14,8 @@ Le projet suit l'arborescence suivante :
 * Textures
 * Sandbox
 * Scenes
-  * GameManager
   * Level1 (scene)
+    * GameManager
     * Checkpoints
     * ReloadPositons
     * Player
