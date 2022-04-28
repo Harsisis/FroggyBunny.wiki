@@ -13,6 +13,7 @@ Le projet suit l'arborescence suivante :
 * Resources
 * Textures
 * Sandbox
+* Features
 * Scenes
   * Level1 (scene)
     * GameManager
