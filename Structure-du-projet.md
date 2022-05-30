@@ -89,7 +89,7 @@ Contient toutes les caméras du jeu, et notamment la Main Camera.
 A pour enfants les éléments qui doivent revenir à leur position X et Y initiale lors de la mort du joueur pour éviter le Soft Lock.
 
 ## Prefabs 
-Contient les éléments préfabriqués d'un GameObject (sprite, animations associées, sons associés...). Il s'agit d'une source, et les éléments de se dossier doivent être copiés lors de leur utilisation.
+Contient les éléments préfabriqués d'un GameObject (sprite, animations associées, sons associés...) et sont des copies des préfabriqués du dossier "Prefabs" du root.
 
 ## GUI
 Contient tous les éléments de L'UI, soit Canvas et Inventory. Ce dernier montre le score du joueur.
