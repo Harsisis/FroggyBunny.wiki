@@ -4,25 +4,25 @@ Le projet suit l'arborescence suivante :
 
 * Animations
 * Audio
- * Music
- * SFX
+  * Music
+  * SFX
 * Features
 * Others
 * Plugins
 * Prefabs
 * Resources
 * Scenes
- * Level_(numéro du niveau)_
-  * Game Manager
-  * Cameras
-  * Player
-  * Reload Positions
-  * GUI
-  * Triggers
-  * Checkpoints
-  * World
-  * Others
-  * Sandbox **<!> Local uniquement**
+  * Level_(numéro du niveau)_
+    * Game Manager
+    * Cameras
+    * Player
+    * Reload Positions
+    * GUI
+    * Triggers
+    * Checkpoints
+    * World
+    * Others
+    * Sandbox **<!> Local uniquement**
 * Scripts
 
 # Structure générale
