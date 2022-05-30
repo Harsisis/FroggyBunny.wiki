@@ -43,7 +43,7 @@ Contient les fichiers audio des musiques du jeu.
 
 ## Features
 
-C'est ici que sont développé toutes les fonctionnalités et les modules du jeu qui sont à intégrer directement dans une scène. A chaque fois qu'une feature est développée, la scène concernée doit être copiée en tant qu'enfant de cet objet et porter un nom identique à la branche qui sera push sur le dépôt GIT. Il ne faut jamais travailler directement sur les niveaux sous peine de conflits impossible à résoudre lors du merge sur la branche principale de développement. 
+C'est ici que sont développé toutes les fonctionnalités et les modules du jeu qui sont à intégrer directement dans une scène. A chaque fois qu'une feature est développée, la scène concernée doit être copiée dans ce dossier et porter un nom identique à la branche qui sera push sur le dépôt GIT. Il ne faut jamais travailler directement sur les niveaux sous peine de conflits impossible à résoudre lors du merge sur la branche principale de développement. 
 
 ## Plugins
 
