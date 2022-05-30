@@ -71,7 +71,7 @@ Le dossier est composé des éléments qui ne correspondent à aucun autre crit�
 
 # Structure d'un niveau
 
-## GameManager
+## Game Manager
 
 C'est dans cet objet que sont rattachés les scripts communs à toutes les scènes, tel que le "Dont Destroy On Load", "Pause menu" ou encore le "Game Over Manager". C'est ici qu'il faudrait instancier tous les éléments essentiels à l'entièreté du niveau et à la gestion du jeu. 
 
