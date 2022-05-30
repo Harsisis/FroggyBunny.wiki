@@ -12,7 +12,7 @@ Le projet suit l'arborescence suivante :
 * Prefabs
 * Resources
 * Scenes
-  * Level_(numéro du niveau)_
+  * LevelXX _(numéro du niveau à deux chiffres)_
     * Game Manager
     * Cameras
     * Player
